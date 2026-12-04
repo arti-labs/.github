@@ -2,7 +2,6 @@
      width="256"
      height="256"
      viewBox="0 0 64 64">
-
   <title>Arti Labs</title>
 
   <rect
@@ -27,5 +26,4 @@
     r="4"
     fill="#8B5CF6"
   />
-
 </svg>
