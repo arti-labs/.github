@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./assets/logo.svg" width="96" alt="Arti Labs" />
+  <img src="https://raw.githubusercontent.com/arti-labs/.github/main/profile/assets/logo.png" width="96" alt="Arti Labs" />
 
   <h1>Arti Labs</h1>
 
@@ -27,7 +27,7 @@ over their intelligence, infrastructure, and data.
 <table>
   <tr>
     <td width="56" align="center">
-      <img src="./assets/brain.svg" width="32" alt="Arti AI" />
+      <img src="https://raw.githubusercontent.com/arti-labs/.github/main/profile/assets/brain.png" width="32" alt="Arti AI" />
     </td>
     <td>
       <strong>
@@ -43,7 +43,7 @@ over their intelligence, infrastructure, and data.
   </tr>
   <tr>
     <td width="56" align="center">
-      <img src="./assets/cpu.svg" width="32" alt="Arti Comfy" />
+      <img src="https://raw.githubusercontent.com/arti-labs/.github/main/profile/assets/cpu.png" width="32" alt="Arti Comfy" />
     </td>
     <td>
       <strong>
@@ -58,7 +58,7 @@ over their intelligence, infrastructure, and data.
   </tr>
   <tr>
     <td width="56" align="center">
-      <img src="./assets/clapperboard.svg" width="32" alt="Arti Studio" />
+      <img src="https://raw.githubusercontent.com/arti-labs/.github/main/profile/assets/clapperboard.png" width="32" alt="Arti Studio" />
     </td>
     <td>
       <strong>
@@ -139,7 +139,7 @@ product architecture and development direction.
 
 <div align="center">
 
-  <img src="./assets/logo.svg" width="40" alt="Arti Labs" />
+  <img src="https://raw.githubusercontent.com/arti-labs/.github/main/profile/assets/logo.png" width="40" alt="Arti Labs" />
 
   <p><strong>Built for creativity. Powered by intelligence.</strong></p>
 
