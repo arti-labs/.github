@@ -104,6 +104,21 @@ soát trí tuệ, hạ tầng và dữ liệu của mình.
       làm hàng loạt theo danh sách.
     </td>
   </tr>
+  <tr>
+    <td width="56" align="center">
+      <img src="https://raw.githubusercontent.com/arti-labs/.github/main/profile/assets/globe.png" width="32" alt="Web WBM Entertainment" />
+    </td>
+    <td>
+      <strong>
+        <a href="https://github.com/arti-labs/web">Web WBM Entertainment</a>
+      </strong>
+      <br/>
+      <strong>Website công ty</strong>
+      <br/>
+      Trang <a href="https://wbmentertainment.com">wbmentertainment.com</a>
+      và khu quản trị nội dung.
+    </td>
+  </tr>
 </table>
 
 ## Kiến trúc
@@ -155,8 +170,8 @@ Riêng việc viết chữ (sáng tác lời, truyện, kịch bản, trò
 chuyện), Arti Studio có thể dùng ChatGPT, Claude hoặc Gemini
 ngay trên máy người dùng nếu họ chọn.
 
-Livestream và Arti YT Audio là các hệ thống độc lập, chạy
-riêng và không phụ thuộc Arti AI.
+Livestream, Arti YT Audio và Web WBM Entertainment là các
+hệ thống độc lập, chạy riêng và không phụ thuộc Arti AI.
 
 ## Nguyên tắc
 
